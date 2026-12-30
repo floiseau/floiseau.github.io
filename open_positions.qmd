@@ -1,0 +1,37 @@
+---
+title: "Open Positions"
+---
+
+## Spontaneous applications
+
+I welcome spontaneous applications for internships, PhD positions, and postdoctoral positions.
+
+If you are interested in my research topics, do not hesitate to [contact me](mailto:flavien.loiseau@insa-lyon.fr) with your **CV** and a short description of your **research interests**.
+
+## Current offers
+
+::: {.position-entry}
+### M2 internship: Automatic, frugal, and interpretable modeling of multiphysical and multiaxial behaviors
+
+**Master's internship** (February–August 2027), in collaboration with Julien Taurines.
+Automatic formulation of interpretable models for multiphysical and/or multiaxial behaviors based on sparse regression.
+
+*Location: LaMCoS (INSA Lyon)*
+
+[See the offer (pdf)](resources/stage_M2_MICA.pdf)
+:::
+
+## Past offers
+
+*These offers are closed and kept here for reference.*
+
+::: {.past-offer}
+### M2 internship: Modeling the shearing of an RNR-Na fuel assembly
+
+**Master's internship** (February–August 2027), in collaboration with Orano.
+Numerical simulation of the shearing of sodium-cooled fast reactor fuel assemblies, a key step in the recycling of spent nuclear fuel.
+
+*Location: LaMCoS (INSA Lyon)*
+
+[See the offer](https://floiseau.github.io/2026_Stage_M2_Cisaillage_d_un_assemblage_combustible_RNR-Na/)
+:::

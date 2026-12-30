@@ -14,6 +14,7 @@ website:
     left:
       - publications.qmd
       - talks.qmd
+      - open_positions.qmd
       - open_materials.qmd
       # - resources.qmd
         # right:

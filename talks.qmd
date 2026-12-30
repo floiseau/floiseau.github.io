@@ -4,6 +4,16 @@ title: "Talks"
 
 ## Incoming talks
 
+::: {.talk-entry}
+Sparse regression for analytical surrogate models in fracture mechanics
+
+<strong>Flavien Loiseau</strong>, Véronique Lazarus
+
+*13th European Solid Mechanics Conference (ESMC 2027) <br> Louvain-La-Neuve, Belgium, 5th-9th July, 2027.*
+
+[Abstract (html)](https://floiseau.github.io/ESMC2027_abstract/) • [Abstract (pdf)](https://floiseau.github.io/ESMC2027_abstract/index.pdf)
+:::
+
 
 ## Past talks
 

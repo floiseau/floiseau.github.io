@@ -18,33 +18,39 @@ I place a strong emphasis on establishing solid mathematical foundations for mod
 
 ## News
 
-::: {.news-item}
-📣 [2026-11-26] **M2 internship: Automatic, frugal, and interpretable modeling of multiphysical and multiaxial behaviors**
-
-With Julien Taurines, we are offering a 5-6 month Master's internship (February-August 2027), automatic formulation of intepretable models for multiphysical and/or multiaxial behaviors based on sparse regression.
-
-The internship will take place at LaMCoS (INSA Lyon).
-
-[See the offer](resources/stage_M2_MICA.pdf)
+::: {.news-legend}
+[Position]{.news-legend-item .news-position} [Article]{.news-legend-item .news-article} [Talk]{.news-legend-item .news-talk}
 :::
 
-::: {.news-item}
-📣 [2026-11-17] **M2 internship: Modeling the shearing of an RNR-Na fuel assembly**
+:::: {.news-item .news-article}
+**New article** <br> Brittle fracture of an unsteadily rotated cantilever beam
 
-We are offering a 5-6 month Master's internship (February-August 2027), in collaboration with Orano, on the numerical simulation of the shearing of sodium-cooled fast reactor fuel assemblies, a key step in the recycling of spent nuclear fuel.
+::: {.news-date}
+2026-12-30
 
-The internship will take place at LaMCoS (INSA Lyon).
-
-[See the offer](https://floiseau.github.io/2026_Stage_M2_Cisaillage_d_un_assemblage_combustible_RNR-Na/)
+[Article](https://doi.org/10.1016/j.mechmat.2026.105957)
 :::
+::::
 
-::: {.news-item}
-📝 [2026-09-18] **New preprint online**
+:::: {.news-item .news-position}
+**M2 internship** <br> Automatic, frugal, and interpretable modeling of multiphysical and multiaxial behaviors
 
-Numerical benchmark to assess sensitivity to spatial discretization in quasi-static fracture simulations: Application to phase-field models
+::: {.news-date}
+2026-11-26
 
-[Read on HAL](https://hal.science/hal-05755195)
+[Offer](open_positions.qmd)
 :::
+::::
+
+:::: {.news-item .news-article}
+**New preprint** <br> Numerical benchmark to assess sensitivity to spatial discretization in quasi-static fracture simulations: Application to phase-field models
+
+::: {.news-date}
+2026-09-18
+
+[HAL](https://hal.science/hal-05755195)
+:::
+::::
 
 ## Research
 
