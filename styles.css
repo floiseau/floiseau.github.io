@@ -1,52 +1,26 @@
-/* css styles  for talks */
-.talk-card {
-  border: 1px solid #ddd;
-  padding: 15px;
-  margin-bottom: 20px;
-  border-radius: 5px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  background-color: #f9f9f9;
-}
-
-.talk-card h4 {
-  margin-top: 0;
-}
-
-.talk-card p {
-  margin: 5px 0;
-}
-
-.talk-card a {
-  text-decoration: none;
-  color: #007acc;
-}
-
-.talk-card a:hover {
-  text-decoration: underline;
-}
-
+/* Contact section (index page) */
 .contact-container {
   display: flex;
-  flex-direction: row; /* Aligns items horizontally */
   justify-content: center;
   align-items: center;
-  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+  flex-wrap: wrap;
   gap: 20px;
   margin-top: 20px;
   padding: 10px;
 }
 
 .contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
   margin: 0 10px;
-  display: flex;
-  flex-direction: column; /* Keeps icon and text stacked vertically */
-  align-items: center;
 }
 
-/* Publication styles */
-.publication-entry {
-  border-left: 4px solid #007acc;
+/* Shared entry cards: publications, talks, current offers */
+.publication-entry,
+.talk-entry,
+.position-entry {
   padding: 15px;
   margin-bottom: 20px;
   background-color: #f9f9f9;
@@ -54,11 +28,74 @@
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
-.publication-entry:hover {
+.publication-entry,
+.position-entry {
+  border-left: 4px solid #007acc;
+}
+
+.talk-entry {
+  border-left: 4px solid #2c3e50;
+}
+
+.publication-entry:hover,
+.talk-entry:hover,
+.position-entry:hover {
   background-color: #f0f0f0;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
+.talk-entry p,
+.position-entry p {
+  margin: 5px 0;
+}
+
+.talk-entry em,
+.position-entry em {
+  color: #666;
+  font-size: 0.9em;
+}
+
+/* Shared link badge layout */
+.publication-links a,
+.talk-entry a,
+.position-entry a {
+  display: inline-block;
+  padding: 3px 8px;
+  margin-right: 8px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+/* Badge color schemes */
+.doi-badge,
+.position-entry a {
+  background-color: #e8f4f8;
+  color: #0066cc;
+  border: 1px solid #0066cc;
+}
+
+.doi-badge:hover,
+.position-entry a:hover {
+  background-color: #0066cc;
+  color: white;
+}
+
+.hal-badge,
+.talk-entry a {
+  background-color: #f0f8ff;
+  color: #0056b3;
+  border: 1px solid #0056b3;
+}
+
+.hal-badge:hover,
+.talk-entry a:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+/* Publications (fetched from HAL) */
 .publication-title {
   font-weight: bold;
   margin-bottom: 8px;
@@ -82,7 +119,6 @@
 
 .publication-authors strong {
   color: #2c3e50;
-  font-weight: bold;
 }
 
 .publication-journal {
@@ -93,38 +129,6 @@
 
 .publication-links {
   margin-top: 10px;
-}
-
-.publication-links a {
-  display: inline-block;
-  padding: 3px 8px;
-  margin-right: 8px;
-  border-radius: 3px;
-  text-decoration: none;
-  font-size: 0.85em;
-  font-weight: 500;
-}
-
-.doi-badge {
-  background-color: #e8f4f8;
-  color: #0066cc;
-  border: 1px solid #0066cc;
-}
-
-.doi-badge:hover {
-  background-color: #0066cc;
-  color: white;
-}
-
-.hal-badge {
-  background-color: #f0f8ff;
-  color: #0056b3;
-  border: 1px solid #0056b3;
-}
-
-.hal-badge:hover {
-  background-color: #0056b3;
-  color: white;
 }
 
 .publications-year {
@@ -138,93 +142,138 @@
   color: #2c3e50;
 }
 
-/* Talk entry styles - matching publication styling */
-section.talk-entry,
-.talk-entry {
-  border-left: 4px solid #2c3e50;
-  padding: 15px;
-  margin-bottom: 20px;
-  background-color: #f9f9f9;
-  border-radius: 0 5px 5px 0;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+/* Talks */
+.talk-entry p:first-of-type {
+  margin-bottom: 8px;
+  font-size: 1.05em;
+  color: #2c3e50;
 }
 
-section.talk-entry:hover,
-.talk-entry:hover {
-  background-color: #f0f0f0;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+.talk-entry p:first-of-type + p {
+  color: #555;
+  font-size: 0.95em;
 }
 
-section.talk-entry h3,
-.talk-entry h3 {
+.talk-entry p:first-of-type + p strong {
+  color: #2c3e50;
+}
+
+.talk-entry p:last-child {
+  margin-top: 10px;
+}
+
+/* Current offers */
+.position-entry h3 {
   margin-top: 0;
   margin-bottom: 8px;
   color: #2c3e50;
   font-size: 1.05em;
 }
 
-section.talk-entry p,
-.talk-entry p {
+/* Past offers - muted and compact */
+.past-offer {
+  border-left: 4px solid #ddd;
+  padding: 10px 15px;
+  margin-bottom: 12px;
+  background-color: #fbfbfb;
+  border-radius: 0 5px 5px 0;
+  color: #888;
+}
+
+.past-offer h3 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  color: #777;
+  font-size: 1em;
+}
+
+.past-offer p {
   margin: 5px 0;
-}
-
-section.talk-entry p em,
-.talk-entry p em {
-  color: #666;
-  font-size: 0.9em;
-}
-
-/* Talk title - matching publication title style */
-section.talk-entry p:first-of-type,
-.talk-entry p:first-of-type {
-  font-weight: normal;
-  margin-bottom: 8px;
-  font-size: 1.05em;
-  color: #2c3e50;
-}
-
-/* Talk authors - matching publication authors style */
-section.talk-entry p:first-of-type + p,
-.talk-entry p:first-of-type + p {
-  color: #555;
   font-size: 0.95em;
 }
 
-section.talk-entry p:first-of-type + p strong,
-section.talk-entry p:first-of-type + p <strong>,
-.talk-entry p:first-of-type + p strong,
-.talk-entry p:first-of-type + p <strong> {
-  color: #2c3e50;
-  font-weight: bold;
+.past-offer em {
+  color: #999;
+  font-size: 0.9em;
 }
 
-/* Talk links - matching publication links style */
-section.talk-entry p:last-child,
-.talk-entry p:last-child {
-  margin-top: 10px;
-}
-
-section.talk-entry a,
-.talk-entry a {
+.past-offer a {
   display: inline-block;
   padding: 3px 8px;
-  margin-right: 8px;
   border-radius: 3px;
   text-decoration: none;
   font-size: 0.85em;
   font-weight: 500;
-  background-color: #f0f8ff;
-  color: #0056b3;
-  border: 1px solid #0056b3;
+  color: #888;
+  border: 1px solid #ddd;
 }
 
-section.talk-entry a:hover,
-.talk-entry a:hover {
-  background-color: #0056b3;
-  color: white;
+.past-offer a:hover {
+  background-color: #f0f0f0;
+  border-color: #bbb;
+  color: #555;
 }
 
-/* Loading spinner */
+/* News - minimalistic list with color-coded types */
+.news-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 0;
+  border-top: 1px solid #f0f0f0;
+}
+
+.news-item::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.news-position::before { background-color: #28a745; }
+.news-article::before { background-color: #007acc; }
+.news-talk::before { background-color: #e67e22; }
+
+.news-item p {
+  margin: 0;
+}
+
+.news-item > p {
+  flex: 1;
+}
+
+.news-date {
+  color: #999;
+  font-size: 0.85em;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.news-legend {
+  font-size: 0.78em;
+  color: #999;
+  margin-top: 6px;
+}
+
+.news-legend p {
+  margin: 0;
+}
+
+.news-legend-item {
+  margin-right: 12px;
+}
+
+.news-legend-item::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+/* Loading spinner (publications page) */
 .loading-spinner {
   display: flex;
   flex-direction: column;
@@ -249,26 +298,11 @@ section.talk-entry a:hover,
   100% { transform: rotate(360deg); }
 }
 
-/* Index page styles */
-/* Research areas list */
+/* Index page */
 #research li {
   margin-bottom: 8px;
 }
 
-/* Featured software */
-.featured-software {
-  margin-top: 15px;
-}
-
-.featured-software ul {
-  padding-left: 20px;
-}
-
-.featured-software li {
-  margin-bottom: 8px;
-}
-
-/* Figure caption styling */
 #fig-en-passant figcaption {
   margin-top: 10px;
   font-size: 0.9em;
@@ -276,52 +310,8 @@ section.talk-entry a:hover,
   text-align: left;
 }
 
-/* Video container */
 #fig-en-passant video {
   max-width: 100%;
   border-radius: 5px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-}
-
-/* News items - matching publication/talk styling */
-.news-item {
-  border-left: 4px solid #28a745;
-  padding: 15px;
-  margin-bottom: 20px;
-  background-color: #f9f9f9;
-  border-radius: 0 5px 5px 0;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-
-.news-item:hover {
-  background-color: #f0f0f0;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-}
-
-.news-item p {
-  margin: 0;
-}
-
-.news-item p:first-child {
-  font-size: 1.05em;
-  color: #2c3e50;
-  margin-bottom: 8px;
-}
-
-.news-item a {
-  display: inline-block;
-  padding: 3px 8px;
-  margin-right: 8px;
-  border-radius: 3px;
-  text-decoration: none;
-  font-size: 0.85em;
-  font-weight: 500;
-  background-color: #d4edda;
-  color: #155724;
-  border: 1px solid #155724;
-}
-
-.news-item a:hover {
-  background-color: #155724;
-  color: white;
 }
