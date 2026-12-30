@@ -1,5 +1,5 @@
 
-## Open materials
+## Open Materials
 
 ### gcrack – Solver for Linear Elastic Fracture Mechanics
 
